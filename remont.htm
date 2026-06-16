@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ремонт квартир под ключ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f2f5;
+            color: #1e1e2a;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== ШАПКА ===== */
+        header {
+            background: #1e1e2a;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        header p {
+            font-size: 20px;
+            opacity: 0.8;
+        }
+
+        /* ===== СЕКЦИИ ===== */
+        section {
+            padding: 60px 0;
+        }
+
+        /* фон для секций — чтобы видеть границы */
+        .section-dark {
+            background: #ffffff;
+        }
+
+        .section-light {
+            background: #f0f2f5;
+        }
+
+        h2 {
+            font-size: 32px;
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        /* ===== УСЛУГИ ===== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-align: center;
+            border: 1px solid #e0e0e0;
+        }
+
+        .service-card h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: #555;
+        }
+
+        /* ===== РАБОТЫ ===== */
+        .works-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .work-item {
+            background: #d9d9d9;
+            height: 180px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: #333;
+            background: #d0d0d0;
+            border: 2px dashed #aaa;
+        }
+
+        /* ===== КНОПКА ===== */
+        .btn {
+            display: inline-block;
+            background: #1e1e2a;
+            color: white;
+            padding: 14px 45px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: #33334a;
+        }
+
+        /* ===== КОНТАКТЫ ===== */
+        .contacts {
+            text-align: center;
+            background: white;
+            padding: 45px 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            border: 1px solid #e0e0e0;
+        }
+
+        .contacts p {
+            font-size: 20px;
+            margin: 12px 0;
+        }
+
+        /* ===== ПОДВАЛ ===== */
+        footer {
+            background: #1e1e2a;
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header>
+        <div class="container">
+            <h1>🏠 Ремонт под ключ</h1>
+            <p>Сделаем красиво, быстро и без нервов</p>
+        </div>
+    </header>
+
+    <!-- ===== УСЛУГИ ===== -->
+    <section class="section-light">
+        <div class="container">
+            <h2>Что мы делаем</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>🛠 Косметический</h3>
+                    <p>Покраска, обои, стяжка пола — освежим интерьер</p>
+                </div>
+                <div cla
+ss="service-card">
+                    <h3>🔨 Капитальный</h3>
+                    <p>Перепланировка, электрика, сантехника — полный цикл</p>
+                </div>
+                <div class="service-card">
+                    <h3>🛋 Дизайн-проект</h3>
+                    <p>Разработаем стиль, подберём материалы и мебель</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ПРИМЕРЫ РАБОТ ===== -->
+    <section class="section-dark">
+        <div class="container">
+            <h2>Наши работы</h2>
+            <div class="works-grid">
+                <div class="work-item">📸 Фото 1</div>
+                <div class="work-item">📸 Фото 2</div>
+                <div class="work-item">📸 Фото 3</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== КОНТАКТЫ ===== -->
+    <section class="section-light">
+        <div class="container">
+            <div class="contacts">
+                <h2>Свяжитесь с нами</h2>
+                <p>📞 +7 (999) 123-45-67</p>
+                <p>📱 Telegram: @remont_master</p>
+                <a href="#" class="btn">Заказать звонок</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ПОДВАЛ ===== -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Ремонт под ключ. Все права защищены.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
